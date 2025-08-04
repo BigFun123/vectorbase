@@ -1,0 +1,1 @@
+python src/server.py --port 9001 --host localhost --debug
